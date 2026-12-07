@@ -2,12 +2,12 @@
 
 /* ============ Dua Library — golden + navy ============ */
 :root{
-  --navy:#0A1A33; --navy-2:#0E2242; --navy-deep:#060F22;
-  --gold:#D4AF37; --gold-deep:#C9A227; --gold-soft:#E9CF7A; --gold-pale:#F9F1D7;
-  --cream:#FBF8F0; --white:#FFFFFF;
-  --ink:#16233C; --ink-soft:#2A3A58; --muted:#5B6B8C; --faint:#8A97B3;
-  --line:#E7E0C9; --line-cool:#DDE3F0;
-  --shadow:0 18px 44px rgba(10,26,51,.12); --soft:0 6px 20px rgba(10,26,51,.08);
+  --navy:#101410; --navy-2:#15171A; --navy-deep:#0B0D0B;
+  --gold:#8FD14F; --gold-deep:#3F6B22; --gold-soft:#C4EE93; --gold-pale:#E8F5DC;
+  --cream:#F6F8F3; --white:#FFFFFF;
+  --ink:#101410; --ink-soft:#2A332A; --muted:#5A6656; --faint:#84917C;
+  --line:#E4EADF; --line-cool:#DFE7DC;
+  --shadow:0 18px 44px rgba(16,20,16,.12); --soft:0 6px 20px rgba(16,20,16,.08);
   --radius:14px; --radius-lg:20px;
   --ease:cubic-bezier(.22,.61,.36,1);
 }
@@ -23,35 +23,35 @@ button{font:inherit;cursor:pointer}
 .wrap{width:min(1060px,calc(100% - 36px));margin:auto}
 
 /* ---------- top bar ---------- */
-.dl-top{background:var(--navy-deep);color:#fff;border-bottom:1px solid rgba(212,175,55,.25)}
+.dl-top{background:var(--navy-deep);color:#fff;border-bottom:1px solid rgba(143,209,79,.25)}
 .dl-nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
-.back{color:#C9D4EA;text-decoration:none;font-size:14px;font-weight:500;transition:color .2s}
+.back{color:#D5DFCE;text-decoration:none;font-size:14px;font-weight:500;transition:color .2s}
 .back:hover{color:var(--gold-soft)}
-.dl-count{font-size:13px;color:#8E9CBE}
+.dl-count{font-size:13px;color:#9AA892}
 .dl-count strong{color:var(--gold);font-size:16px}
 
 /* ---------- hero ---------- */
 .dl-hero{position:relative;overflow:hidden;color:#fff;text-align:center;
-  background:radial-gradient(900px 420px at 50% -10%,rgba(212,175,55,.25),transparent 60%),
-             linear-gradient(150deg,#050D1F 0%,var(--navy) 55%,#10294F 100%);
+  background:radial-gradient(900px 420px at 50% -10%,rgba(143,209,79,.25),transparent 60%),
+             linear-gradient(150deg,#0B0D0B 0%,var(--navy) 55%,#1B201B 100%);
   padding:64px 0 0}
 .dl-hero::before{content:"";position:absolute;inset:0;opacity:.1;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='1'%3E%3Crect x='27' y='27' width='30' height='30'/%3E%3Crect x='27' y='27' width='30' height='30' transform='rotate(45 42 42)'/%3E%3Ccircle cx='42' cy='42' r='3'/%3E%3C/g%3E%3C/svg%3E");
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%238FD14F' stroke-width='1'%3E%3Crect x='27' y='27' width='30' height='30'/%3E%3Crect x='27' y='27' width='30' height='30' transform='rotate(45 42 42)'/%3E%3Ccircle cx='42' cy='42' r='3'/%3E%3C/g%3E%3C/svg%3E");
   background-size:84px 84px}
 .dl-hero .wrap{position:relative;z-index:1}
 .ar-callig{font-family:"Amiri",serif;font-size:34px;color:var(--gold-soft);margin-bottom:4px}
 .dl-hero h1{color:#fff;font-size:clamp(38px,5vw,58px);margin:0 0 6px;letter-spacing:-.02em}
 .dl-hero h1 span{color:var(--gold-soft)}
 .urdu-lead{font-family:"Noto Nastaliq Urdu",serif;font-size:20px;color:var(--gold-soft);line-height:2.2;margin:0 0 10px}
-.dl-sub{color:#C9D4EA;font-weight:300;max-width:620px;margin:0 auto 28px;font-size:15.5px}
+.dl-sub{color:#D5DFCE;font-weight:300;max-width:620px;margin:0 auto 28px;font-size:15.5px}
 .hero-scene{display:block;width:100%;height:90px;margin-top:34px}
 
 /* ---------- search ---------- */
 .search-wrap{max-width:560px;margin:0 auto;position:relative;z-index:2}
-.search-box{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid rgba(212,175,55,.5);
+.search-box{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid rgba(143,209,79,.5);
   border-radius:999px;padding:6px 6px 6px 20px;box-shadow:0 12px 32px rgba(0,0,0,.25);
   transition:border-color .25s,box-shadow .25s}
-.search-box:focus-within{border-color:var(--gold);box-shadow:0 0 0 4px rgba(212,175,55,.25)}
+.search-box:focus-within{border-color:var(--gold);box-shadow:0 0 0 4px rgba(143,209,79,.25)}
 .search-box svg{width:20px;height:20px;stroke:var(--gold-deep);fill:none;stroke-width:2;flex:none}
 .search-box input{flex:1;border:0;background:transparent;padding:12px 0;font-size:15px;color:var(--ink);outline:none;min-width:0}
 .search-box input::placeholder{color:var(--faint)}
@@ -60,12 +60,12 @@ button{font:inherit;cursor:pointer}
 
 /* ---------- category chips ---------- */
 .chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:24px 0 8px;position:relative;z-index:2}
-.chip{border:1.5px solid rgba(212,175,55,.45);background:rgba(212,175,55,.08);color:var(--gold-soft);
+.chip{border:1.5px solid rgba(143,209,79,.45);background:rgba(143,209,79,.08);color:var(--gold-soft);
   padding:10px 20px;border-radius:999px;font-size:13.5px;font-weight:600;
   transition:all .22s var(--ease)}
-.chip:hover{background:rgba(212,175,55,.2);transform:translateY(-2px)}
+.chip:hover{background:rgba(143,209,79,.2);transform:translateY(-2px)}
 .chip.active{background:linear-gradient(135deg,var(--gold),var(--gold-deep));color:var(--navy-deep);border-color:transparent;
-  box-shadow:0 8px 20px rgba(212,175,55,.4)}
+  box-shadow:0 8px 20px rgba(143,209,79,.4)}
 .chip .n{opacity:.7;font-weight:500;font-size:12px;margin-left:4px}
 
 /* ---------- dua grid ---------- */
@@ -76,15 +76,15 @@ button{font:inherit;cursor:pointer}
   box-shadow:var(--soft);display:flex;flex-direction:column;
   opacity:0;transform:translateY(24px);animation:rise .6s var(--ease) forwards;animation-delay:var(--d,0s);
   transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .28s}
-.dua-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(212,175,55,.55)}
+.dua-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(143,209,79,.55)}
 @keyframes rise{to{opacity:1;transform:none}}
 .dua-top{display:flex;align-items:center;justify-content:space-between;gap:10px;
   padding:14px 20px;background:linear-gradient(120deg,var(--navy-2),var(--navy-deep));
-  border-bottom:1px solid rgba(212,175,55,.3)}
+  border-bottom:1px solid rgba(143,209,79,.3)}
 .dua-title{color:#fff;font-size:15.5px;font-weight:600;margin:0}
 .ref-badge{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;
   padding:6px 12px;border-radius:999px}
-.ref-badge.quran{background:rgba(212,175,55,.18);color:var(--gold-soft);border:1px solid rgba(212,175,55,.5)}
+.ref-badge.quran{background:rgba(143,209,79,.18);color:var(--gold-soft);border:1px solid rgba(143,209,79,.5)}
 .ref-badge.hadith{background:rgba(233,207,122,.12);color:#B9C6E4;border:1px solid rgba(185,198,228,.4)}
 .dua-arabic{font-family:"Amiri",serif;direction:rtl;text-align:right;font-size:25px;line-height:2.1;
   color:var(--navy);padding:26px 24px 6px}
@@ -93,7 +93,7 @@ button{font:inherit;cursor:pointer}
 .dua-urdu{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;text-align:right;line-height:2.3;
   font-size:16.5px;color:var(--ink);padding:16px 24px 0}
 .dua-virtue{margin:16px 24px 0;background:var(--gold-pale);border:1px solid var(--line);
-  border-radius:12px;padding:14px 16px;font-size:13.5px;color:#4A3D10;line-height:1.7}
+  border-radius:12px;padding:14px 16px;font-size:13.5px;color:#33451F;line-height:1.7}
 .dua-virtue strong{color:var(--gold-deep)}
 .dua-ref{margin:12px 24px 0;font-size:12.5px;color:var(--faint);font-weight:600;letter-spacing:.03em}
 .dua-actions{display:flex;gap:10px;padding:18px 24px 22px;margin-top:auto}
@@ -118,13 +118,13 @@ button{font:inherit;cursor:pointer}
 .dl-note .ref{color:var(--gold-deep);font-weight:600;font-size:13.5px}
 
 /* ---------- footer ---------- */
-.dl-footer{background:linear-gradient(180deg,var(--navy),var(--navy-deep));color:#AEBBDA;
-  padding:44px 0;text-align:center;font-size:14px;border-top:1px solid rgba(212,175,55,.28)}
+.dl-footer{background:linear-gradient(180deg,var(--navy),var(--navy-deep));color:#B9C6B2;
+  padding:44px 0;text-align:center;font-size:14px;border-top:1px solid rgba(143,209,79,.28)}
 .dl-footer strong{color:var(--gold-soft)}
 .dl-links{margin:10px 0}
-.dl-links a{color:#C9D4EA;text-decoration:none;margin:0 4px}
+.dl-links a{color:#D5DFCE;text-decoration:none;margin:0 4px}
 .dl-links a:hover{color:var(--gold-soft)}
-.dl-disc{font-size:12.5px;color:#7E8CAF;max-width:560px;margin:10px auto 0;line-height:1.7}
+.dl-disc{font-size:12.5px;color:#8B9884;max-width:560px;margin:10px auto 0;line-height:1.7}
 .dl-disc a{color:var(--gold-soft)}
 
 /* ---------- responsive ---------- */

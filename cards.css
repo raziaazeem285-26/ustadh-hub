@@ -4,8 +4,8 @@
    that styles.css lacks, inherits the rest. */
 
 :root{
-  --navy-800:#0A1A33;
-  --gold-light:#E9CF7A;
+  --navy-800:#101410;
+  --gold-light:#C4EE93;
   --paper:#FFFFFF;
 }
 
@@ -13,7 +13,7 @@
 .cards{display:grid;gap:1.3rem}
 .card{
   background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
-  overflow:hidden;box-shadow:0 4px 14px rgba(6,15,34,.06);
+  overflow:hidden;box-shadow:0 4px 14px rgba(16,20,16,.06);
   display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease;
   font-family:'Poppins',system-ui,sans-serif;
 }
@@ -36,7 +36,7 @@
   padding:.28rem .75rem;border-radius:999px;
 }
 .pill.cat{background:var(--navy-800);color:var(--gold-light)}
-.pill.time{background:var(--gold-soft);color:#7A5E14}
+.pill.time{background:var(--gold-soft);color:#3F6B22}
 .dot{opacity:.5}
 
 /* ---------- Breakpoints ---------- */
