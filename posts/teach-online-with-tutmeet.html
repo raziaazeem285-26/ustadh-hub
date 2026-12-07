@@ -102,7 +102,7 @@
   <nav class="crumbs" aria-label="Breadcrumb">
     <a href="../index.html">Home</a><span aria-hidden="true">›</span>
     <a href="../blog.html">Blog</a><span aria-hidden="true">›</span>
-    <a href="../categories/CAT_teach-online-with-tutmeet.html">Daily Life</a>
+    <a href="../categories/daily-life.html">Daily Life</a>
   </nav>
 
   <div class="article-layout">
@@ -193,7 +193,16 @@
       </div>
 
       <nav class="prevnext" aria-label="More articles">
-<a class="pn-card" href="/posts/surah-at-tariq-night-comer-piercing-star.html">
+<a class="pn-card" href="/posts/surah-al-balad-city-climb-steep-path.html">
+          <span class="pn-dir">&larr; Newer article</span>
+          <span class="pn-title">Surah Al-Balad: The City, the Climb, and the Steep Path</span>
+          <span class="pn-meta">7 Dec, 2026 &middot; 7 min read</span>
+        </a>
+<a class="pn-card" href="/posts/surah-ash-shams-the-sun-and-the-soul.html">
+          <span class="pn-dir">Older article &rarr;</span>
+          <span class="pn-title">Surah Ash-Shams: The Sun, the Soul, and the Choice</span>
+          <span class="pn-meta">7 Dec, 2026 &middot; 7 min read</span>
+        </a>
           <span class="pn-dir">Older article &rarr;</span>
           <span class="pn-title">Surah At-Tariq: The Night-Comer and the Piercing Star</span>
           <span class="pn-meta">6 Dec, 2026 &middot; 7 min read</span>
@@ -330,7 +339,7 @@
   });
   // Sidebar: build index, popular posts and category counts from /posts.json at runtime
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
-  var CATteach-online-with-tutmeet={"Duas & Fazilat":"duas-fazilat","Quran":"quran","Hadith":"hadith","Seerah & Stories":"seerah-stories","Daily Life":"daily-life"};
+  var CATSLUG={"Duas & Fazilat":"duas-fazilat","Quran":"quran","Hadith":"hadith","Seerah & Stories":"seerah-stories","Daily Life":"daily-life"};
   var CATOR=["Duas & Fazilat","Quran","Hadith","Seerah & Stories","Daily Life"];
   var POSTS=[];
   fetch('/posts.json').then(function(r){return r.json();}).then(function(d){
@@ -344,7 +353,7 @@
     POSTS.forEach(function(p){counts[p.c]=(counts[p.c]||0)+1;});
     var cc=document.getElementById('catCounts');
     cc.innerHTML=CATOR.filter(function(c){return counts[c];}).map(function(c){
-      return '<a class="cat-row" href="/categories/'+CATteach-online-with-tutmeet[c]+'.html"><span>'+esc(c)+'</span><span class="cat-count">'+counts[c]+'</span></a>';
+      return '<a class="cat-row" href="/categories/'+CATSLUG[c]+'.html"><span>'+esc(c)+'</span><span class="cat-count">'+counts[c]+'</span></a>';
     }).join('');
   }).catch(function(){
     var pl=document.getElementById('popList');
