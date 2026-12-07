@@ -907,3 +907,50 @@ body,body.home{
   .main-nav{background:#FFFFFF;border-left:1px solid #E4EADF;box-shadow:-18px 0 44px rgba(16,20,16,.14)}
   .main-nav a{border-bottom:1px solid #E4EADF}
 }
+
+/* ============================================================
+   READABILITY HOTFIX (owner feedback Dec 7, 2026): the light
+   theme flip left dark-theme white/lime text on white surfaces.
+   Force dark, readable text everywhere on light backgrounds.
+   Lime green stays ONLY as accent/background, never as body text.
+   ============================================================ */
+body.home .section-head h2{color:var(--ink)}
+body.home .section-head .kicker{color:#3F6B22}
+body.home .section-head a.more{color:#3F6B22}
+.hero-in .kicker{color:#3F6B22}
+.hero-in p{color:#43503F}
+.btn.ghost-light{border-color:rgba(63,107,34,.55);color:#3F6B22}
+.btn.ghost-light:hover{background:rgba(143,209,79,.16);color:var(--ink)}
+.featured.glass .featured-body h2 a{color:var(--ink)}
+.featured.glass .byline strong{color:var(--ink)}
+body.home .card-body h3 a{color:var(--ink)}
+body.home .pill.time{background:#E8F5DC;color:#3F6B22}
+body.home .widget-title,.widget-title{color:#3F6B22;border-bottom-color:#E4EADF}
+body.home .search-wrap input[type=search],.search-wrap input[type=search]{background:#F6F8F3;border-color:#E4EADF;color:var(--ink)}
+body.home .search-wrap input[type=search]::placeholder,.search-wrap input[type=search]::placeholder{color:#84917C}
+body.home .search-results a span,.search-results a span{color:var(--ink)}
+body.home .pop-title,.pop-title{color:var(--ink)}
+body.home .cat-row,.cat-row{color:var(--ink)}
+body.home .cat-count,.cat-count{background:#E8F5DC;color:#3F6B22}
+.about-mini h3{color:var(--ink)}
+.about-mini a{color:#3F6B22}
+.follow-widget a{color:var(--ink);background:#F6F8F3}
+body.home .cat-tile b{color:var(--ink)}
+body.home .social-card b{color:var(--ink)}
+.byline strong{color:var(--ink)}
+.share-label{color:var(--ink)}
+.pill-cat{background:#E8F5DC;color:#3F6B22}
+.article-body a:hover{color:#3F6B22}
+.crumbs a:hover{color:var(--ink)}
+.rel-cat{color:#3F6B22}
+.rel-name{color:var(--ink)}
+.blog-grid .card-body h3 a{color:var(--ink)}
+.blog-grid .pill.cat{background:#101410;color:#C4EE93}
+.blog-grid .pill.time{background:#E8F5DC;color:#3F6B22}
+.search-box input{background:#F6F8F3;border:1px solid #E4EADF;color:var(--ink)}
+.search-box input::placeholder{color:#84917C}
+.search-meta strong{color:#3F6B22}
+.widget-trial h3{color:#3F6B22}
+.blog-listing .search-box input[type=search]{color:var(--ink)}
+.blog-listing .search-box input[type=search]::placeholder{color:#84917C}
+.toc-card a:hover{color:#3F6B22}
